@@ -77,7 +77,7 @@ SQL Server was used to import, clean, validate, and analyze the dataset.
 
 ### Exploratory Data Analysis
 
-Completed 50 business-focused SQL analysis questions covering:
+Completed 49 business-focused SQL analysis questions covering:
 
 * Overall sales, profit, orders, and customers.
 * Sales and profit by category and sub-category.
@@ -144,9 +144,9 @@ The report includes:
 
 ## Dashboard Preview
 
-Dashboard screenshots will be added here.
+### Executive Dashboard
 
-<!-- ### Executive Dashboard ![Executive Dashboard](Dashboard_Screenshots/Executive_Dashboard.png)  ### 
+![Executive Dashboard](Dashboard_Screenshots/Executive_Dashboard.png)
 
 ## Business Insights
 
