@@ -1,34 +1,32 @@
 # Retail Sales Analysis | SQL Server & Power BI
 
-An end-to-end retail sales analytics project using **Microsoft SQL Server and Power BI** to analyze sales performance, profitability, customer behavior, product performance, and regional trends.
+An end-to-end retail sales analytics project built with **Microsoft SQL Server and Power BI**. The project uses the Superstore dataset to examine sales performance, profitability, customer and product performance, regional trends, discounts, and shipping methods.
 
-The project demonstrates practical skills in SQL data cleaning, exploratory data analysis, data modeling, DAX, dashboard development, and business analysis.
+It demonstrates a practical analytics workflow covering data preparation, SQL-based exploratory analysis, dimensional data modeling, DAX measures, interactive reporting, and documented business findings.
 
 ---
 
 ## Project Overview
 
-The objective of this project is to analyze retail transaction data and identify patterns that can help understand business performance and support data-driven decisions.
+The objective of this project is to explore retail transaction data, identify performance patterns, and present the results in an interactive Power BI report.
 
-The analysis covers sales trends, profitability, customer contribution, product performance, regional performance, discount patterns, and shipping methods.
-
-The project follows a practical analytics workflow, starting with raw data preparation in SQL Server and ending with an interactive Power BI dashboard.
+The workflow starts with raw CSV data, moves through cleaning and analysis in SQL Server, and finishes with a dimensional model and dashboard in Power BI. Twelve selected business findings are documented separately; the SQL scripts and Power BI report provide the supporting analytical detail.
 
 ## Tools & Technologies
 
-* **Microsoft SQL Server** – Data import, cleaning, validation, and analysis
-* **SQL** – Exploratory data analysis and business queries
-* **Power BI** – Data modeling, DAX measures, and dashboard development
-* **Power Query** – Data transformation
-* **Microsoft Excel** – Data inspection
-* **GitHub** – Project documentation and version control
+- **Microsoft SQL Server** — Data import, cleaning, validation, and analysis
+- **SQL** — Exploratory data analysis and business queries
+- **Power BI** — Data modeling, DAX measures, and dashboard development
+- **Power Query** — Data transformation
+- **Microsoft Excel** — Data inspection
+- **GitHub** — Project documentation and version control
 
 ## Dataset
 
-* **Dataset:** Superstore Sales Dataset
-* **Total Records:** 9,994
-* **Domain:** Retail
-* **Data Includes:** Orders, customers, products, sales, profit, discounts, shipping details, and geographical information.
+- **Dataset:** Superstore Sales Dataset
+- **Records:** 9,994
+- **Domain:** Retail
+- **Data includes:** Orders, customers, products, sales, profit, discounts, shipping details, and geographical information.
 
 ## Project Workflow
 
@@ -48,7 +46,7 @@ Exploratory Data Analysis
 Power BI - Data Transformation
        |
        v
-Data Modeling (Fact & Dimension Tables)
+Dimensional Data Model
        |
        v
 DAX Measures & KPIs
@@ -57,7 +55,7 @@ DAX Measures & KPIs
 Interactive Dashboard
        |
        v
-Business Insights
+Documented Business Findings
 ```
 
 ## SQL Analysis
@@ -66,99 +64,91 @@ SQL Server was used to import, clean, validate, and analyze the dataset.
 
 ### Data Cleaning
 
-* Imported raw data into SQL Server.
-* Created a staging table (`Raw_superstore`).
-* Checked for missing values and duplicate records.
-* Validated date fields.
-* Removed duplicate records where appropriate.
-* Trimmed unnecessary spaces.
-* Converted columns to appropriate data types.
-* Created a cleaned table (`Superstore_Clean`).
+- Imported the source data into SQL Server.
+- Created a staging table (`Raw_superstore`).
+- Checked for missing values and duplicate records.
+- Validated date fields.
+- Removed duplicate records where appropriate.
+- Trimmed unnecessary spaces.
+- Converted columns to appropriate data types.
+- Created a cleaned table (`Superstore_Clean`).
 
 ### Exploratory Data Analysis
 
-Completed 49 business-focused SQL analysis questions covering:
+Completed **49 SQL analysis scripts** covering:
 
-* Overall sales, profit, orders, and customers.
-* Sales and profit by category and sub-category.
-* Regional and state-level performance.
-* Monthly and yearly sales trends.
-* Month-over-Month and Year-over-Year growth.
-* Running total and contribution analysis.
-* Top-performing and loss-making products.
-* Customer sales and profitability.
-* Discount analysis.
-* Shipping performance.
-* Ranking and window-function analysis.
+- Overall sales, profit, orders, and customers.
+- Sales and profit by category and sub-category.
+- Regional and state-level performance.
+- Monthly and yearly sales trends.
+- Month-over-Month and Year-over-Year growth.
+- Running totals and contribution analysis.
+- Top-performing and loss-making products.
+- Customer sales and profitability.
+- Discount analysis.
+- Shipping performance.
+- Ranking and window-function analysis.
 
 SQL concepts used include JOINs, CTEs, subqueries, CASE expressions, aggregate functions, window functions, and date functions.
 
-## Power BI Dashboard
+## Power BI
 
-The cleaned data was connected to Power BI to develop an analytical data model and interactive dashboard.
+The cleaned data was transformed and modeled in Power BI to create an interactive analytical report.
 
-### Data Modeling
+### Data Model
 
-Created a dimensional model containing:
+The model contains the following fact and dimension tables:
 
-* FactOrders
-* DimCustomer
-* DimProduct
-* DimLocation
-* DimShipMode
-* DimDate
+- `FactOrders`
+- `DimCustomer`
+- `DimProduct`
+- `DimLocation`
+- `DimShipMode`
+- `DimDate`
 
-The model separates transactional data from descriptive dimensions to support analytical reporting.
+The model separates transactional data from descriptive dimensions to support analysis across customers, products, locations, shipping methods, and dates.
 
 ### DAX Measures
 
-Created measures to calculate key business metrics, including:
+Measures were created for key business metrics, including:
 
-* Total Sales
-* Total Profit
-* Total Orders
-* Total Customers
-* Total Quantity
-* Profit Margin %
-* Average Order Value
-* Average Selling Price
-* Sales per Customer
-* Profit per Customer
-* Sales YTD, MTD, and QTD
-* Previous Year Sales
-* Year-over-Year Growth
-* Running Total Sales
-* Product and order-level metrics
+- Total Sales
+- Total Profit
+- Total Orders
+- Total Customers
+- Total Quantity
+- Profit Margin %
+- Average Order Value
+- Average Selling Price
+- Sales per Customer
+- Profit per Customer
+- Sales YTD, MTD, and QTD
+- Previous Year Sales
+- Year-over-Year Growth and Growth %
+- Running Total Sales
+- Product- and order-level metrics
 
 ### Dashboard Features
 
 The report includes:
 
-* KPI cards for overall business performance.
-* Monthly sales trend analysis.
-* Sales and profit by category.
-* Regional sales performance.
-* Top 10 customers by sales.
-* Top 10 products by sales.
-* Interactive slicers for Year, Region, Category, Segment, and Ship Mode.
+- KPI cards for overall business performance.
+- Monthly sales trend.
+- Sales and profit by category.
+- Sales by region.
+- Top 10 customers by sales.
+- Top 10 products by sales.
+- Interactive slicers for Year, Region, Category, Segment, and Ship Mode.
 
 ## Dashboard Preview
-
-### Executive Dashboard
 
 ![Executive Dashboard](Dashboard_Screenshots/Executive_Dashboard.png)
 
 ## Business Insights
 
-The final analysis focuses on translating numerical findings into meaningful business observations.
+The accompanying `Business_Insights.docx` documents **12 selected business questions and their findings**.
 
-The insight documentation follows this structure:
-
-**Business Question → Finding → Evidence → Business Implication**
-
-The objective is to explain not only what happened in the data, but also why the findings may matter from a business perspective.
-
-The completed findings will be documented in the `PowerBI` and `Documentation` sections of this repository.
+The SQL analysis scripts and Power BI report contain the supporting analysis. The written findings document highlights selected results without duplicating every query output or dashboard visual.
 
 ## Repository Structure
 
@@ -178,8 +168,7 @@ Retail-sales-analysis-sql-powerbi/
 │   └── Business_Insights.docx
 │
 ├── Dashboard_Screenshots/
-│   ├── Executive_Dashboard.png
-│   └── Detailed_Analysis.png
+│   └── Executive_Dashboard.png
 │
 ├── Documentation/
 │   └── Project_Documentation.pdf
@@ -187,21 +176,17 @@ Retail-sales-analysis-sql-powerbi/
 └── README.md
 ```
 
-*Note: The folder and file names above represent the intended final structure. Update them to match the actual repository after reorganizing the files.*
-
 ## Key Learning Outcomes
 
-Through this project, I gained practical experience in:
-
-* Cleaning and validating real-world structured datasets.
-* Writing SQL queries to answer business questions.
-* Using advanced SQL concepts for analytical problem-solving.
-* Building fact and dimension tables.
-* Understanding relationships and data modeling in Power BI.
-* Creating reusable DAX measures.
-* Developing interactive dashboards.
-* Converting analytical findings into business implications.
+- Cleaning and validating a structured dataset.
+- Writing SQL queries to investigate business questions.
+- Applying CTEs, subqueries, aggregate functions, and window functions.
+- Designing fact and dimension tables.
+- Working with relationships and date dimensions in Power BI.
+- Creating reusable DAX measures and time-intelligence calculations.
+- Building an interactive dashboard to communicate business performance.
+- Presenting selected analytical findings clearly.
 
 ---
 
-**Project Status:** Core SQL analysis and Power BI dashboard development completed. Business insight documentation and final repository presentation are being finalized.
+**Project Status:** SQL data cleaning and 49 EDA scripts completed. Power BI data model, DAX measures, and dashboard completed. Twelve selected business findings documented.
